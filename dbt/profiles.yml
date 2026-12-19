@@ -1,0 +1,7 @@
+semantic_chat:
+  target: dev
+  outputs:
+    dev:
+      type: duckdb
+      path: ../data/semantic_chat.duckdb
+      threads: 4

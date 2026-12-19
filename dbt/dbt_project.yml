@@ -1,0 +1,11 @@
+name: 'semantic_chat'
+version: '1.0.0'
+profile: 'semantic_chat'
+model-paths: ["models"]
+
+models:
+  semantic_chat:
+    staging:
+      +materialized: view
+    marts:
+      +materialized: table
