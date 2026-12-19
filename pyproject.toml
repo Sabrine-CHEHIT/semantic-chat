@@ -1,0 +1,31 @@
+[project]
+name = "semantic-chat"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+authors = [
+    { name = "CHEHIT Sabrine", email = "sabrina1998chehit@outlook.fr" }
+]
+requires-python = ">=3.12"
+dependencies = [
+    "dbt-core>=1.12.8",
+    "dbt-duckdb>=1.12.0",
+    "duckdb>=2.0.1",
+    "plotly>=7.2.0",
+    "pydantic>=2.14.4",
+    "streamlit>=1.68.0",
+]
+
+[project.scripts]
+semantic-chat = "semantic_chat:main"
+
+[build-system]
+requires = ["uv_build>=0.14.0,<0.15.0"]
+build-backend = "uv_build"
+
+[dependency-groups]
+dev = [
+    "pre-commit>=4.7.0",
+    "pytest>=9.2.0",
+    "ruff>=0.17.8",
+]
